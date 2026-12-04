@@ -1,0 +1,1044 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#e52b35">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Remove image backgrounds online with Remove.bg. Create transparent PNGs, change backgrounds, and process multiple photos privately in your browser.">
+  <meta name="keywords" content="best image background remover, best background remover, best bg remover, remove bg, bg remove, background remove, background remover, bg remover, remove background free, free bg remover online, image bg remover, photo background remover free, remove background from picture, remove image background online, transparent background maker, remove bg, bg remove, background remover, bg remover, remove background, remove image background, image background remover, remove background from image, remove photo background, photo background remover, online background remover, free background remover, free bg remover, background eraser, image background eraser, transparent background, transparent PNG, PNG background remover, remove white background, remove black background, remove solid background, photo cutout, image cutout, background changer, change photo background, change image background, product photo background remover, portrait background remover, logo background remover, passport photo background, batch background remover, bulk background remover, background removal online, remove picture background, erase image background, background removal tool, image background tool, photo editor, PNG maker, transparent image maker, background remover online free, remove bg online, bg remover online, image cutout tool, remove image backdrop, remove backdrop, transparent photo, remove background PNG, background remover for ecommerce, product image editor, browser background remover, private image background remover, Remove.bg by SANKHA">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="theme-color" content="#e52b35">
+  <meta name="color-scheme" content="light">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Remove.bg by SANKHA">
+  <meta property="og:title" content="Remove.bg — Free Online Image Background Remover">
+  <meta property="og:description" content="Remove image backgrounds, create transparent PNG files and add a new background. Process images directly in your browser.">
+  <meta property="og:image" content="https://raw.githubusercontent.com/sushantjha-np/remove-bg/refs/heads/main/remove-bg-fav.jpg">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Remove.bg — Free Online Background Remover">
+  <meta name="twitter:description" content="A browser-based tool to remove image backgrounds and export transparent PNGs.">
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/sushantjha-np/remove-bg/refs/heads/main/remove-bg-fav.jpg">
+  <title>Remove.bg | Free Online Background Remover</title>
+  <link rel="icon" type="image/jpeg" href="https://raw.githubusercontent.com/sushantjha-np/remove-bg/refs/heads/main/remove-bg-fav.jpg">
+  <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/sushantjha-np/remove-bg/refs/heads/main/remove-bg-fav.jpg">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@graph":[
+      {
+        "@type":"WebApplication",
+        "name":"Remove.bg",
+        "alternateName":["Remove BG by SANKHA","Remove.bg Background Remover"],
+        "applicationCategory":"MultimediaApplication",
+        "operatingSystem":"Any modern browser",
+        "description":"An independent browser-based image background remover by SANKHA. Remove simple backgrounds, refine cutouts, change background colors or images, and export transparent PNG files. Processing takes place locally on the user's device.",
+        "creator":{"@id":"https://sankha.jhasushant.com.np#organization"},
+        "isAccessibleForFree":true,
+        "browserRequirements":"A modern browser with JavaScript enabled",
+        "keywords":["background remover","remove background from image","bg remover","remove bg online","transparent PNG","photo background remover","batch background removal"],
+        "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
+        "featureList":["Free image background removal","Batch image processing","Transparent PNG export","Background color replacement","Custom background image","Manual erase and restore tools","On-device image processing"]
+      },
+      {
+        "@type":"Organization",
+        "@id":"https://sankha.jhasushant.com.np#organization",
+        "name":"SANKHA",
+        "url":"https://sankha.jhasushant.com.np",
+        "description":"Technology company"
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --red:#e52b35;
+      --red-dark:#c91e2b;
+      --ink:#17191d;
+      --muted:#747982;
+      --line:#e8e9ec;
+      --panel:#ffffff;
+      --page:#f5f6f8;
+      --soft:#fafafb;
+      --green:#17865b;
+      --radius:18px;
+      --shadow:0 14px 42px rgba(22,26,34,.07);
+      font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--page);color:var(--ink);font-size:14px;line-height:1.5}
+    button,input{font:inherit}
+    button{cursor:pointer}
+    button:focus-visible,input:focus-visible{outline:3px solid rgba(229,43,53,.25);outline-offset:2px}
+    .topbar{height:70px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 clamp(18px,4vw,56px);position:sticky;top:0;z-index:20}
+    .brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);min-width:0}
+    .brand-mark{width:39px;height:39px;display:grid;place-items:center;background:var(--red);border-radius:12px;flex:none;box-shadow:0 5px 12px rgba(229,43,53,.18)}
+    .brand-mark svg{width:24px;height:24px}
+    .brand-name{font-size:16px;font-weight:850;letter-spacing:.045em;line-height:1.05}
+    .brand-sub{display:block;font-size:9px;font-weight:750;letter-spacing:.19em;color:#8d929a;margin-top:4px}
+    .top-actions{display:flex;align-items:center;gap:15px}
+    .privacy-note{display:flex;align-items:center;gap:7px;color:#5d6662;font-size:12px;font-weight:650}
+    .privacy-note svg{color:var(--green)}
+    .top-link{color:#5e636b;text-decoration:none;font-size:12px;font-weight:650}
+    .top-link:hover{color:var(--red)}
+    .intro{max-width:1500px;margin:0 auto;padding:34px clamp(18px,4vw,56px) 22px;display:flex;align-items:flex-end;justify-content:space-between;gap:20px}
+    .eyebrow{font-size:10px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--red);margin-bottom:8px}
+    h1{font-size:clamp(26px,3vw,38px);letter-spacing:-.045em;line-height:1.1;margin:0;font-weight:800}
+    .intro p{margin:9px 0 0;color:var(--muted);font-size:13px;max-width:660px}
+    .local-chip{border:1px solid #e9d4d5;background:#fff7f7;color:#a5232c;border-radius:999px;padding:8px 12px;font-size:11px;font-weight:750;white-space:nowrap;display:flex;gap:7px;align-items:center}
+    .workspace-wrap{max-width:1500px;margin:0 auto;padding:0 clamp(12px,2.2vw,30px) 28px}
+    .workspace{display:grid;grid-template-columns:250px minmax(0,1fr) 292px;gap:13px;align-items:stretch;min-height:680px}
+    .panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);min-width:0}
+    .queue-panel{display:flex;flex-direction:column;overflow:hidden;min-height:680px}
+    .panel-head{padding:17px 16px 13px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:8px}
+    .panel-title{font-size:12px;font-weight:800;letter-spacing:.01em}
+    .count{font-size:10px;font-weight:800;color:#737983;background:#f0f1f3;border-radius:20px;padding:3px 7px}
+    .icon-btn{width:30px;height:30px;border:1px solid var(--line);background:#fff;border-radius:9px;display:grid;place-items:center;color:#5f646c;padding:0}
+    .icon-btn:hover{border-color:#f1a4a8;color:var(--red)}
+    .queue-list{padding:10px;display:flex;flex-direction:column;gap:7px;overflow:auto;max-height:525px;min-height:90px}
+    .queue-empty{padding:30px 15px;text-align:center;color:#9297a0;font-size:12px}
+    .queue-item{border:1px solid transparent;background:#fafafb;border-radius:12px;display:grid;grid-template-columns:52px minmax(0,1fr) 26px;gap:9px;align-items:center;padding:7px;text-align:left;width:100%;position:relative;color:var(--ink)}
+    .queue-item:hover{background:#fff;border-color:#eee}
+    .queue-item.active{background:#fff7f7;border-color:#efb8bb;box-shadow:0 0 0 1px rgba(229,43,53,.04)}
+    .queue-thumb{width:52px;height:52px;object-fit:cover;border-radius:8px;background:repeating-conic-gradient(#ddd 0 25%,#f7f7f7 0 50%) 0/12px 12px}
+    .queue-meta{min-width:0}
+    .queue-filename{display:block;font-size:11px;font-weight:750;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    .queue-status{display:block;color:#858a93;font-size:10px;margin-top:4px}
+    .queue-status.done{color:var(--green)}
+    .queue-status.working{color:var(--red)}
+    .remove-queue{border:0;background:transparent;color:#a0a4aa;width:25px;height:25px;border-radius:7px;font-size:17px;line-height:1;padding:0}
+    .remove-queue:hover{background:#ffebec;color:var(--red)}
+    .queue-bottom{margin-top:auto;padding:12px;border-top:1px solid var(--line);display:grid;gap:8px}
+    .text-btn{border:0;background:transparent;color:#727780;font-size:11px;font-weight:700;padding:7px}
+    .text-btn:hover{color:var(--red)}
+    .btn{border:0;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 14px;font-size:12px;font-weight:750;transition:transform .15s,background .15s,border-color .15s;white-space:nowrap}
+    .btn:active{transform:translateY(1px)}
+    .btn-primary{background:var(--red);color:#fff;box-shadow:0 5px 14px rgba(229,43,53,.16)}
+    .btn-primary:hover{background:var(--red-dark)}
+    .btn-secondary{background:#fff;color:#30343a;border:1px solid var(--line)}
+    .btn-secondary:hover{border-color:#eaa3a7;color:var(--red)}
+    .btn-soft{background:#fff2f2;color:#bd2630;border:1px solid #f4d1d3}
+    .btn-soft:hover{background:#ffe9ea}
+    .btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+    .full{width:100%}
+    .editor-panel{display:flex;flex-direction:column;overflow:hidden;min-height:680px}
+    .editor-head{min-height:58px;padding:12px 17px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .file-title-wrap{min-width:0}
+    .file-title{font-size:12px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:340px}
+    .file-dimensions{font-size:10px;color:#8b9098;margin-top:3px}
+    .status-pill{font-size:10px;color:#858a93;background:#f2f3f5;border-radius:20px;padding:5px 9px;font-weight:750;white-space:nowrap}
+    .status-pill.ready{color:var(--green);background:#eaf7f1}
+    .status-pill.working{color:#ba2832;background:#fff0f0}
+    .stage{position:relative;flex:1;min-height:470px;background:#f0f1f3;display:grid;place-items:center;padding:28px;overflow:hidden}
+    .stage:before{content:"";position:absolute;inset:0;opacity:.25;background-image:radial-gradient(#c9cbd0 .7px,transparent .7px);background-size:16px 16px;pointer-events:none}
+    .stage.drop-active{outline:3px dashed var(--red);outline-offset:-10px;background:#fff6f6}
+    .stage-inner{position:relative;z-index:1;max-width:100%;max-height:100%;display:flex;align-items:center;justify-content:center}
+    #previewCanvas{display:none;max-width:100%;max-height:590px;width:auto;height:auto;object-fit:contain;border-radius:3px;box-shadow:0 12px 32px rgba(21,25,33,.14);touch-action:none;cursor:crosshair;background-color:#fff;background-image:linear-gradient(45deg,#e9eaec 25%,transparent 25%),linear-gradient(-45deg,#e9eaec 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#e9eaec 75%),linear-gradient(-45deg,transparent 75%,#e9eaec 75%);background-size:18px 18px;background-position:0 0,0 9px,9px -9px,-9px 0}
+    .empty-state{position:relative;z-index:1;text-align:center;max-width:430px;padding:25px}
+    .upload-symbol{width:70px;height:70px;border:1px solid #f3c7c9;border-radius:21px;background:#fff7f7;color:var(--red);display:grid;place-items:center;margin:0 auto 17px}
+    .empty-state h2{font-size:19px;letter-spacing:-.025em;margin:0 0 6px}
+    .empty-state p{font-size:12px;color:#7b818a;margin:0 auto 17px;max-width:330px}
+    .file-support{font-size:10px;color:#9a9ea5;margin-top:11px}
+    .drop-hint{display:none;position:absolute;z-index:3;inset:20px;border:2px dashed var(--red);border-radius:17px;background:rgba(255,247,247,.93);color:#b3212b;place-items:center;font-weight:800;font-size:14px;pointer-events:none}
+    .stage.drop-active .drop-hint{display:grid}
+    .progress-area{display:none;padding:10px 17px;border-top:1px solid var(--line);background:#fff}
+    .progress-area.visible{display:block}
+    .progress-line{display:flex;justify-content:space-between;gap:10px;font-size:10px;color:#747a83;margin-bottom:6px}
+    .progress-track{height:5px;background:#f0e7e8;border-radius:10px;overflow:hidden}
+    .progress-fill{height:100%;width:0;background:var(--red);border-radius:10px;transition:width .16s}
+    .editor-bottom{padding:13px 16px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .bottom-note{font-size:10px;color:#888e97}
+    .export-actions{display:flex;gap:7px;flex-wrap:wrap}
+    .export-actions .btn{padding:9px 11px;font-size:11px}
+    .settings-panel{overflow:hidden;min-height:680px}
+    .settings-tabs{display:grid;grid-template-columns:1fr 1fr;padding:7px;gap:5px;background:#fafafb;border-bottom:1px solid var(--line)}
+    .tab{border:0;background:transparent;border-radius:9px;padding:9px 5px;font-size:11px;color:#777d86;font-weight:750}
+    .tab.active{background:#fff;color:var(--red);box-shadow:0 1px 5px rgba(0,0,0,.07)}
+    .settings-content{padding:15px 14px}
+    .setting-section{padding-bottom:16px;margin-bottom:15px;border-bottom:1px solid #f0f0f2}
+    .setting-section:last-child{border:0;margin:0;padding:0}
+    .setting-heading{font-size:11px;font-weight:800;margin-bottom:4px}
+    .setting-help{font-size:10px;color:#9297a0;line-height:1.5;margin-bottom:10px}
+    .segmented{display:grid;grid-template-columns:1fr 1fr;gap:5px;background:#f1f2f4;padding:4px;border-radius:10px}
+    .segment{border:0;border-radius:7px;padding:8px 5px;background:transparent;color:#69707a;font-size:10px;font-weight:750}
+    .segment.active{background:#fff;color:var(--red);box-shadow:0 1px 4px rgba(0,0,0,.08)}
+    .range-row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:12px 0 4px}
+    .range-label{font-size:10px;color:#666c75;font-weight:700}
+    .range-value{font-size:10px;color:#333;font-weight:800;font-variant-numeric:tabular-nums}
+    input[type=range]{width:100%;accent-color:var(--red);height:18px;margin:0;cursor:pointer}
+    .tool-row{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:9px}
+    .tool-choice{background:#fff;border:1px solid var(--line);border-radius:9px;padding:8px 6px;color:#626873;font-size:10px;font-weight:750}
+    .tool-choice.active{border-color:#eca6aa;background:#fff7f7;color:#b9232d}
+    .small-action{font-size:10px;padding:8px 10px;border-radius:8px}
+    .swatches{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:10px}
+    .swatch{width:100%;aspect-ratio:1;border:2px solid #fff;outline:1px solid #dedfe3;border-radius:9px;padding:0;position:relative;overflow:hidden}
+    .swatch.selected{outline:2px solid var(--red);outline-offset:1px}
+    .swatch.transparent{background-color:#fff;background-image:linear-gradient(45deg,#ddd 25%,transparent 25%),linear-gradient(-45deg,#ddd 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#ddd 75%),linear-gradient(-45deg,transparent 75%,#ddd 75%);background-size:10px 10px;background-position:0 0,0 5px,5px -5px,-5px 0}
+    .color-row{display:flex;align-items:center;gap:9px;margin-top:10px}
+    .color-input{width:38px;height:34px;padding:3px;border:1px solid var(--line);border-radius:8px;background:#fff;cursor:pointer}
+    .color-label{font-size:10px;color:#737982}
+    .bg-preview-row{display:flex;align-items:center;gap:9px;padding:8px;background:#fafafb;border:1px solid var(--line);border-radius:10px;margin-top:10px}
+    .bg-thumb{width:42px;height:42px;border-radius:7px;object-fit:cover;background:#eee}
+    .bg-label{font-size:10px;font-weight:750;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    .remove-bg{border:0;background:transparent;color:#9297a0;font-size:17px;padding:2px 5px}
+    .remove-bg:hover{color:var(--red)}
+    .notice{background:#fff8ed;border:1px solid #f3e3c9;color:#85602d;border-radius:9px;padding:9px;font-size:10px;line-height:1.45;margin-top:10px}
+    .hidden{display:none!important}
+    .seo-section{max-width:1300px;margin:0 auto;padding:35px clamp(18px,4vw,56px) 42px}
+    .seo-section h2{font-size:19px;letter-spacing:-.025em;margin:0 0 8px}
+    .seo-section>p{max-width:900px;color:#737983;font-size:12px;margin:0 0 22px;line-height:1.8}
+    .seo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .seo-card{background:#fff;border:1px solid var(--line);border-radius:13px;padding:15px}
+    .seo-card h3{font-size:12px;margin:0 0 5px}
+    .seo-card p{font-size:11px;line-height:1.65;color:#7a8089;margin:0}
+    .faq{margin-top:25px;border-top:1px solid var(--line);padding-top:19px}
+    .faq h2{font-size:16px;margin-bottom:12px}
+    .faq details{border-bottom:1px solid var(--line);padding:10px 0}
+    .faq summary{font-size:12px;font-weight:750;cursor:pointer}
+    .faq details p{font-size:11px;color:#777e87;line-height:1.7;max-width:900px;margin:8px 0 2px}
+    .site-footer{background:#17191d;color:#fff;padding:24px clamp(18px,4vw,56px);display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    .footer-brand{display:flex;align-items:center;gap:12px}
+    .footer-mark{width:42px;height:42px;border-radius:12px;background:var(--red);display:grid;place-items:center}
+    .footer-mark svg{width:25px;height:25px}
+    .footer-name{font-size:13px;letter-spacing:.12em;font-weight:850}
+    .footer-kind{font-size:9px;letter-spacing:.15em;color:#a5a8af;margin-top:3px;text-transform:uppercase}
+    .footer-slogan{font-size:11px;color:#c5c7cc;margin-top:4px}
+    .footer-meta{text-align:right;color:#8e929a;font-size:10px;line-height:1.7}
+    .toast{position:fixed;z-index:50;bottom:22px;left:50%;transform:translate(-50%,20px);background:#202329;color:#fff;padding:11px 15px;border-radius:10px;font-size:11px;box-shadow:0 8px 30px rgba(0,0,0,.2);opacity:0;pointer-events:none;transition:.22s;max-width:min(90vw,500px);text-align:center}
+    .toast.show{opacity:1;transform:translate(-50%,0)}
+    .spinner{width:13px;height:13px;border:2px solid rgba(229,43,53,.2);border-top-color:var(--red);border-radius:50%;display:inline-block;animation:spin .7s linear infinite;vertical-align:-2px}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    @media(max-width:1120px){.workspace{grid-template-columns:220px minmax(0,1fr)}.settings-panel{grid-column:1/-1;min-height:0}.settings-content{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.setting-section{margin:0;padding:0 8px 12px;border-bottom:0;border-right:1px solid #f0f0f2}.setting-section:nth-child(even){border-right:0}.settings-panel{overflow:visible}.settings-tabs{max-width:360px}.editor-panel,.queue-panel{min-height:650px}}
+    @media(max-width:720px){.topbar{height:60px;padding:0 15px}.privacy-note{font-size:0}.privacy-note svg{width:19px;height:19px}.top-link{display:none}.intro{padding:25px 17px 17px;align-items:flex-start;flex-direction:column;gap:12px}.intro p{font-size:12px}.local-chip{padding:6px 9px}.workspace-wrap{padding:0 9px 20px}.workspace{grid-template-columns:1fr;gap:9px}.queue-panel{min-height:0;order:2}.queue-list{flex-direction:row;max-height:none;overflow-x:auto;min-height:100px}.queue-item{min-width:190px;max-width:220px}.queue-empty{min-width:100%;padding:18px}.queue-bottom{grid-template-columns:1fr 1fr}.editor-panel{min-height:570px;order:1}.stage{min-height:390px;padding:12px}.editor-head{padding:11px 13px}.editor-bottom{padding:11px}.bottom-note{width:100%}.settings-panel{order:3}.settings-content{grid-template-columns:1fr;padding:12px}.setting-section{border:0;border-bottom:1px solid #f0f0f2;padding:0 0 14px;margin:0 0 13px}.seo-section{padding:27px 17px}.seo-grid{grid-template-columns:1fr}.site-footer{padding:21px 18px}.footer-meta{text-align:left;width:100%}}
+    @media(max-width:390px){.export-actions{width:100%}.export-actions .btn{flex:1}.file-title{max-width:180px}.stage{min-height:330px}}
+
+    .brand-logo-wrap{width:42px;height:42px;border-radius:12px;overflow:hidden;background:var(--red);position:relative;display:grid;place-items:center;flex:none;box-shadow:0 5px 14px rgba(229,43,53,.15)}
+    .brand-logo{width:42px;height:42px;object-fit:cover;position:absolute;inset:0}
+    .brand-logo-fallback{color:#fff;font-size:12px;font-weight:900;letter-spacing:-.04em}
+    .workspace:not(.has-batch) .download-all-option{display:none}
+    .brand-name{font-size:18px;letter-spacing:-.035em}
+    .brand-sub{letter-spacing:.13em}
+    .workspace{grid-template-columns:minmax(0,1fr);min-height:0}
+    .workspace.has-batch{grid-template-columns:210px minmax(0,1fr)}
+    .workspace.editing{grid-template-columns:minmax(0,1fr) 300px}
+    .workspace.has-batch.editing{grid-template-columns:210px minmax(0,1fr) 300px}
+    .queue-panel{display:none!important;min-height:0}
+    .workspace.has-batch .queue-panel{display:flex!important}
+    .settings-panel{display:none!important;min-height:0}
+    .workspace.editing .settings-panel{display:block!important;min-height:0;overflow:auto;max-height:760px}
+    .editor-panel{min-height:570px}
+    .workspace:not(.has-result) .editor-panel{min-height:470px}
+    .editor-bottom{display:none}
+    .workspace.has-result .editor-bottom{display:flex}
+    .result-action-group{display:flex;align-items:center;gap:9px}
+    .download-wrap{position:relative}
+    .download-menu{position:absolute;right:0;bottom:calc(100% + 9px);z-index:25;width:230px;background:#fff;border:1px solid var(--line);border-radius:13px;padding:6px;box-shadow:0 16px 42px rgba(22,26,34,.15)}
+    .download-menu button{width:100%;border:0;background:#fff;border-radius:9px;text-align:left;padding:10px;color:var(--ink);display:flex;flex-direction:column;gap:3px}
+    .download-menu button:hover:not(:disabled){background:#fff5f5}
+    .download-menu button span{font-size:12px;font-weight:800}
+    .download-menu button small{font-size:10px;color:#858b94}
+    .download-menu button:disabled{opacity:.4;cursor:not-allowed}
+    .download-menu .download-all-option{border-top:1px solid #f0f0f2;margin-top:4px;padding-top:12px}
+    .result-icon-btn{width:40px;height:40px;border-radius:11px;color:#363b43}
+    .result-icon-btn:disabled{opacity:.35;cursor:not-allowed}
+    .edit-panel-head{padding:15px 14px 12px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;font-size:12px}
+    .settings-tabs{position:sticky;top:0;z-index:2}
+    .seo-section{max-width:1160px}
+    .seo-section>p{font-size:12px;line-height:1.85}
+    .faq .independent-note{font-size:10px;color:#9297a0;margin-top:15px}
+    .site-footer{border-top:3px solid #e94a28;background:#17191d}
+    .footer-brand{align-items:center}
+    .sankha-logo-link{width:78px;height:58px;display:flex;align-items:center;justify-content:center;flex:none}
+    .sankha-logo{max-width:78px;max-height:58px;object-fit:contain}
+    .footer-slogan{color:#f05a32;font-weight:750;letter-spacing:.01em}
+    .footer-site-link{font-size:10px;color:#f2a083;text-decoration:none;display:inline-block;margin-top:4px}
+    .footer-site-link:hover,.footer-meta a:hover{color:#fff}
+    .footer-meta a{color:#f08b66;text-decoration:none;font-weight:750}
+    .footer-meta strong{color:#eee}
+    .local-chip{color:#ae3d20;background:#fff7f2;border-color:#f0d4c9}
+    .btn-primary{background:#e52b35}
+    .btn-primary:hover{background:#c91e2b}
+    @media(max-width:1120px){.workspace.has-batch,.workspace.editing,.workspace.has-batch.editing{grid-template-columns:minmax(0,1fr)}.workspace.editing .settings-panel{grid-column:1;max-height:none}.workspace.has-batch .queue-panel{grid-column:1}.workspace.editing .settings-content{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+    @media(max-width:720px){.workspace.has-batch,.workspace.editing,.workspace.has-batch.editing{grid-template-columns:minmax(0,1fr)}.workspace.has-batch .queue-panel{order:2}.workspace.editing .settings-panel{order:3}.workspace.editing .settings-content{grid-template-columns:1fr}.editor-panel{min-height:540px}.editor-bottom{align-items:center}.result-action-group{width:auto}.download-menu{right:0}.footer-meta{text-align:left}}
+    @media(max-width:440px){.editor-bottom{gap:10px}.result-action-group{width:100%;justify-content:flex-end}.download-wrap{flex:1}.download-wrap>.btn{width:100%}.file-title{max-width:190px}.result-icon-btn{flex:none}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Remove.bg home">
+      <span class="brand-logo-wrap" id="brandLogoWrap"><span class="brand-logo-fallback" aria-hidden="true">BG</span><img class="brand-logo" id="brandLogo" src="https://raw.githubusercontent.com/sushantjha-np/remove-bg/refs/heads/main/remove-bg-fav.jpg" alt="" width="42" height="42"></span>
+      <span><span class="brand-name">Remove.bg</span><span class="brand-sub">BACKGROUND REMOVER</span></span>
+    </a>
+    <div class="top-actions">
+      <span class="privacy-note"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg> Private processing</span>
+      <a class="top-link" href="#how-it-works">How it works</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="intro">
+      <div>
+        <div class="eyebrow">Free online background remover</div>
+        <h1>Remove image backgrounds</h1>
+        <p>Upload an image to make its background transparent.</p>
+      </div>
+      <div class="local-chip"><span aria-hidden="true">●</span> Files stay on your device</div>
+    </section>
+
+    <div class="workspace-wrap">
+      <section class="workspace" aria-label="Remove.bg image background remover">
+        <aside class="panel queue-panel" aria-label="Image queue">
+          <div class="panel-head">
+            <div style="display:flex;align-items:center;gap:8px"><span class="panel-title">Your images</span><span class="count" id="imageCount">0</span></div>
+            <button class="icon-btn" id="addMoreBtn" title="Add images" aria-label="Add images"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg></button>
+          </div>
+          <div class="queue-list" id="queueList"><div class="queue-empty">Your uploaded images will appear here.</div></div>
+          <div class="queue-bottom">
+            <button class="btn btn-secondary full" id="queueAddBtn">＋ Add images</button>
+            <button class="text-btn" id="clearAllBtn">Clear queue</button>
+          </div>
+        </aside>
+
+        <section class="panel editor-panel" aria-label="Processed image preview and download options">
+          <div class="editor-head">
+            <div class="file-title-wrap"><div class="file-title" id="currentTitle">No image selected</div><div class="file-dimensions" id="currentDimensions">Choose an image to begin</div></div>
+            <span class="status-pill" id="statusPill">Waiting for image</span>
+          </div>
+          <div class="stage" id="stage">
+            <div class="stage-inner" id="stageInner">
+              <div class="empty-state" id="emptyState">
+                <div class="upload-symbol"><svg width="31" height="31" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5"/><path d="M4 15.5v3A1.5 1.5 0 0 0 5.5 20h13a1.5 1.5 0 0 0 1.5-1.5v-3"/></svg></div>
+                <h2>Upload an image</h2>
+                <p>Drag and drop an image here, or choose a file from your device.</p>
+                <button class="btn btn-primary" id="mainUploadBtn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5"/><path d="M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg> Upload images</button>
+                <div class="file-support">PNG · JPG · JPEG · WEBP · BMP · GIF</div>
+              </div>
+              <canvas id="previewCanvas" aria-label="Image preview. Use the selected brush tool to refine the cutout."></canvas>
+            </div>
+            <div class="drop-hint">Drop images to add them to the queue</div>
+          </div>
+          <div class="progress-area" id="progressArea">
+            <div class="progress-line"><span id="progressLabel">Preparing image…</span><span id="progressPercent">0%</span></div>
+            <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+          </div>
+          <div class="editor-bottom" id="resultActions">
+            <span class="bottom-note" id="bottomNote">Your processed image will appear here.</span>
+            <div class="result-action-group">
+              <div class="download-wrap">
+                <button class="btn btn-primary" id="downloadOptionsBtn" aria-expanded="false" aria-controls="downloadMenu">Download Options <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button>
+                <div class="download-menu hidden" id="downloadMenu" role="menu">
+                  <button id="downloadStandardBtn" role="menuitem" disabled><span>Standard PNG</span><small>Smaller file · up to 1600 px</small></button>
+                  <button id="downloadHdBtn" role="menuitem" disabled><span>HD PNG</span><small>Full working resolution</small></button>
+                  <button id="downloadAllBtn" role="menuitem" class="download-all-option" disabled><span>Download all images</span><small>Batch export as ZIP</small></button>
+                </div>
+              </div>
+              <button class="icon-btn result-icon-btn" id="shareBtn" type="button" aria-label="Share processed image" title="Share" disabled><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"/></svg></button>
+              <button class="icon-btn result-icon-btn" id="editToggleBtn" type="button" aria-label="Edit image" title="Edit image" aria-expanded="false" disabled><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9"><path d="m15 5 4 4M4 20l4.2-.8L19 8.4a2.1 2.1 0 0 0-3-3L5.2 16.2 4 20Z"/><path d="M13 20h7"/></svg></button>
+            </div>
+          </div>
+        </section>
+
+        <aside class="panel settings-panel" id="settingsPanel" aria-label="Image editing tools">
+          <div class="edit-panel-head"><strong>Edit image</strong><button class="icon-btn" id="closeEditBtn" type="button" aria-label="Close editing tools" title="Close"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m18 6-12 12M6 6l12 12"/></svg></button></div>
+          <div class="settings-tabs" role="tablist" aria-label="Editor settings">
+            <button class="tab active" id="cutoutTab" role="tab" aria-selected="true">Cutout</button>
+            <button class="tab" id="backgroundTab" role="tab" aria-selected="false">Background</button>
+          </div>
+          <div class="settings-content" id="cutoutSettings">
+            <div class="setting-section">
+              <div class="setting-heading">Removal method</div>
+              <div class="setting-help">Automatic removal works best when the background has a fairly consistent color.</div>
+              <div class="segmented"><button class="segment active" data-mode="auto">Auto edge</button><button class="segment" data-mode="sample">Picked color</button></div>
+              <div class="range-row"><span class="range-label">Color tolerance</span><span class="range-value" id="toleranceValue">38</span></div>
+              <input type="range" id="toleranceRange" min="8" max="150" value="38" aria-label="Color tolerance">
+              <div class="range-row"><span class="range-label">Edge softness</span><span class="range-value" id="featherValue">5</span></div>
+              <input type="range" id="featherRange" min="0" max="30" value="5" aria-label="Edge softness">
+              <button class="btn btn-primary full" id="processBtn" style="margin-top:12px" disabled>Apply removal settings</button>
+              <button class="btn btn-secondary full small-action" id="pickColorBtn" style="margin-top:7px" disabled>⌖ Pick background from image</button>
+            </div>
+            <div class="setting-section">
+              <div class="setting-heading">Manual refinement</div>
+              <div class="setting-help">Brush away leftover background or restore parts of the subject. Paint directly on the preview.</div>
+              <div class="tool-row"><button class="tool-choice active" data-brush="erase">⌫ Erase</button><button class="tool-choice" data-brush="restore">＋ Restore</button></div>
+              <button class="btn btn-secondary full small-action" id="undoBtn" style="margin-top:8px" disabled>↶ Undo last edit</button>
+              <div class="range-row"><span class="range-label">Brush size</span><span class="range-value" id="brushValue">36 px</span></div>
+              <input type="range" id="brushRange" min="6" max="180" value="36" aria-label="Brush size">
+              <div class="notice">Tip: use a smaller brush around hair, fabric edges, and detailed objects. Brush edits affect the active image only.</div>
+            </div>
+            <div class="setting-section">
+              <div class="setting-heading">Processing note</div>
+              <div class="setting-help">This standalone edition uses local color segmentation and connected-edge detection. It does not send photos to a cloud service or use a remote AI model.</div>
+            </div>
+          </div>
+          <div class="settings-content hidden" id="backgroundSettings">
+            <div class="setting-section">
+              <div class="setting-heading">Background color</div>
+              <div class="setting-help">Choose a preset or any custom color. Choose transparent for a clean PNG cutout.</div>
+              <div class="swatches">
+                <button class="swatch transparent selected" data-bg="transparent" title="Transparent" aria-label="Transparent background"></button>
+                <button class="swatch" style="background:#ffffff" data-bg="#ffffff" title="White" aria-label="White background"></button>
+                <button class="swatch" style="background:#17191d" data-bg="#17191d" title="Black" aria-label="Black background"></button>
+                <button class="swatch" style="background:#e52b35" data-bg="#e52b35" title="Red" aria-label="Red background"></button>
+                <button class="swatch" style="background:#dce8f5" data-bg="#dce8f5" title="Soft blue" aria-label="Soft blue background"></button>
+                <button class="swatch" style="background:#e8e2d9" data-bg="#e8e2d9" title="Warm beige" aria-label="Warm beige background"></button>
+                <button class="swatch" style="background:#d9e7df" data-bg="#d9e7df" title="Sage" aria-label="Sage background"></button>
+                <button class="swatch" style="background:#f3dce5" data-bg="#f3dce5" title="Pink" aria-label="Pink background"></button>
+                <button class="swatch" style="background:#777f8d" data-bg="#777f8d" title="Slate" aria-label="Slate background"></button>
+                <button class="swatch" style="background:#f5c66d" data-bg="#f5c66d" title="Gold" aria-label="Gold background"></button>
+              </div>
+              <div class="color-row"><input type="color" class="color-input" id="customColor" value="#ffffff" aria-label="Custom background color"><span class="color-label">Choose any custom color</span></div>
+            </div>
+            <div class="setting-section">
+              <div class="setting-heading">Use your own background</div>
+              <div class="setting-help">Add an image from your gallery. It will fit the canvas while keeping your subject in front.</div>
+              <button class="btn btn-secondary full" id="addBackgroundBtn"><span style="font-size:17px;line-height:10px">＋</span> Add background image</button>
+              <div id="backgroundImageRow" class="bg-preview-row hidden"><img class="bg-thumb" id="backgroundThumb" alt="Selected background"><span class="bg-label" id="backgroundName">Background image</span><button class="remove-bg" id="removeBackgroundBtn" title="Remove background image" aria-label="Remove background image">×</button></div>
+            </div>
+            <div class="setting-section">
+              <div class="setting-heading">Background placement</div>
+              <div class="setting-help">Your chosen background is cropped to fill the image area. Transparent export keeps the subject cutout only.</div>
+            </div>
+          </div>
+        </aside>
+      </section>
+    </div>
+
+    <section class="seo-section" id="how-it-works">
+      <h2>Free online image background remover</h2>
+      <p>Remove.bg is an independent background remover from SANKHA. Use it to remove a background from an image, make a photo background transparent, prepare product pictures, or replace a plain backdrop with a solid color or another image. Images are processed in your browser and are not sent to a background-removal server.</p>
+      <div class="seo-grid">
+        <article class="seo-card"><h3>Remove a background from a photo</h3><p>Use the online bg remover to create a clean cutout from a picture with a simple, consistent background. Export the result as a transparent PNG.</p></article>
+        <article class="seo-card"><h3>Change or replace the image background</h3><p>Choose white, black, red, or another custom color. You can also add a background image from your gallery and place your subject over it.</p></article>
+        <article class="seo-card"><h3>Batch background removal</h3><p>Add multiple images, process them in sequence, switch between the results, and export the finished batch as a ZIP file.</p></article>
+      </div>
+      <div class="faq">
+        <h2>Frequently asked questions</h2>
+        <details><summary>How do I remove the background from an image?</summary><p>Choose Upload images, select one or more photos, and let the browser process them. When the cutout is ready, choose Standard PNG or HD PNG from Download Options.</p></details>
+        <details><summary>Is this background remover free?</summary><p>Yes. This browser-based version is free to use and does not require an account, subscription, API key, or image-processing service.</p></details>
+        <details><summary>Can I download an image with a transparent background?</summary><p>Yes. Keep the transparent background selected in the editing panel and export as PNG. PNG supports transparency, while JPG does not.</p></details>
+        <details><summary>Can I change the background to white, black, or a custom color?</summary><p>Yes. Open the pencil editing tools, choose Background, and select a preset, pick a custom color, or add an image from your device.</p></details>
+        <details><summary>Can I remove backgrounds from multiple images?</summary><p>Yes. Select multiple files in the upload window. They are processed one after another and can be downloaded individually or together as a ZIP archive.</p></details>
+        <details><summary>Are my photos uploaded to a server?</summary><p>No. The files are decoded and processed locally in your browser. They are not uploaded to SANKHA or a third-party image-processing API by this page.</p></details>
+        <details><summary>Does it automatically remove every kind of background?</summary><p>The automatic method detects colors connected to the outside edges of an image. It works best with plain or consistently colored backgrounds. Complex scenes, fine hair, transparent objects, motion blur, and colors shared by the subject and background may need manual editing. This version does not use a cloud AI model.</p></details>
+        <details><summary>What is the difference between Standard PNG and HD PNG?</summary><p>Standard PNG scales large images down to a maximum longest edge of 1600 pixels. HD PNG keeps the full working resolution available in the browser session.</p></details>
+        <p class="independent-note">Remove.bg is an independent product of SANKHA. It is not affiliated with Canva or the former remove.bg service.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <a class="sankha-logo-link" href="https://sankha.jhasushant.com.np" target="_blank" rel="noopener noreferrer" aria-label="SANKHA Technology Company">
+        <img class="sankha-logo" src="https://raw.githubusercontent.com/sushantjha-np/SANKHA/refs/heads/main/Sankha-Icon.png" alt="SANKHA logo" width="78" height="58" loading="lazy">
+      </a>
+      <div>
+        <div class="footer-name">SANKHA</div>
+        <div class="footer-kind">Technology Company</div>
+        <div class="footer-slogan">Innovation with SANKHA's vibrations</div>
+        <a class="footer-site-link" href="https://sankha.jhasushant.com.np" target="_blank" rel="noopener noreferrer">sankha.jhasushant.com.np</a>
+      </div>
+    </div>
+    <div class="footer-meta"><strong>Remove.bg is a product of <a href="https://sankha.jhasushant.com.np" target="_blank" rel="noopener noreferrer">SANKHA</a>.</strong><br>Independent background removal tool · Not affiliated with Canva or the former remove.bg service.<br>© <span id="yearNow"></span> SANKHA. All rights reserved.</div>
+  </footer>
+
+  <input type="file" id="fileInput" accept="image/*" multiple hidden>
+  <input type="file" id="backgroundInput" accept="image/*" hidden>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+  (() => {
+    'use strict';
+
+    const $ = (id) => document.getElementById(id);
+    const state = {
+      items: [], activeId: null, tolerance: 38, feather: 5, mode: 'auto',
+      sampledColor: null, brush: 'erase', brushSize: 36, background: 'transparent',
+      backgroundBitmap: null, backgroundObjectUrl: null, backgroundName: '',
+      sampling: false, processing: false, totalPixels: 0, toastTimer: null, editing: false, downloadOpen: false
+    };
+    const MAX_FILES = 24;
+    const MAX_FILE_BYTES = 35 * 1024 * 1024;
+    const MAX_SIDE = 2400;
+    const SESSION_PIXEL_BUDGET = 18000000;
+    const preview = $('previewCanvas');
+    const previewCtx = preview.getContext('2d', { willReadFrequently: true });
+    const stage = $('stage');
+
+    $('yearNow').textContent = new Date().getFullYear();
+    $('brandLogo').addEventListener('error', () => $('brandLogo').remove());
+
+    function toast(message) {
+      const el = $('toast');
+      el.textContent = message;
+      el.classList.add('show');
+      clearTimeout(state.toastTimer);
+      state.toastTimer = setTimeout(() => el.classList.remove('show'), 2800);
+    }
+    function yieldFrame() { return new Promise(resolve => requestAnimationFrame(() => resolve())); }
+    function activeItem() { return state.items.find(item => item.id === state.activeId) || null; }
+    function safeName(name) {
+      return (name || 'image').replace(/\.[^.]+$/, '').replace(/[\\/:*?"<>|]+/g, '-').replace(/\s+/g, '-').slice(0, 70) || 'image';
+    }
+    function setProgress(label, percent, visible = true) {
+      $('progressArea').classList.toggle('visible', visible);
+      $('progressLabel').textContent = label;
+      $('progressPercent').textContent = `${Math.max(0, Math.min(100, Math.round(percent)))}%`;
+      $('progressFill').style.width = `${Math.max(0, Math.min(100, percent))}%`;
+    }
+    function setStatus(item, status) {
+      item.status = status;
+      renderQueue();
+      if (item.id === state.activeId) {
+        const pill = $('statusPill');
+        pill.textContent = status === 'processing' ? 'Processing' : status === 'done' ? 'Cutout ready' : status === 'error' ? 'Could not load' : 'Queued';
+        pill.className = `status-pill ${status === 'processing' ? 'working' : status === 'done' ? 'ready' : ''}`;
+      }
+    }
+    function updateButtons() {
+      const item = activeItem();
+      const ready = !!item && item.status === 'done' && !state.processing;
+      ['downloadStandardBtn','downloadHdBtn'].forEach(id => $(id).disabled = !ready);
+      $('undoBtn').disabled = !ready || !item.undoMask;
+      $('processBtn').disabled = !item || state.processing;
+      $('pickColorBtn').disabled = !ready;
+      $('shareBtn').disabled = !ready;
+      $('editToggleBtn').disabled = !ready;
+      $('downloadAllBtn').disabled = !state.items.some(x => x.status === 'done') || state.processing;
+      $('imageCount').textContent = state.items.length;
+      const workspace = document.querySelector('.workspace');
+      workspace.classList.toggle('has-result', ready);
+      workspace.classList.toggle('has-batch', state.items.length > 1);
+      workspace.classList.toggle('editing', state.editing && ready);
+      $('editToggleBtn').setAttribute('aria-expanded', String(state.editing && ready));
+      $('downloadOptionsBtn').setAttribute('aria-expanded', String(state.downloadOpen));
+      $('downloadMenu').classList.toggle('hidden', !state.downloadOpen);
+      if (!ready && state.editing) { state.editing = false; workspace.classList.remove('editing'); }
+      if (!state.items.length) $('resultActions').classList.remove('visible');
+    }
+
+    function renderQueue() {
+      const list = $('queueList');
+      list.innerHTML = '';
+      if (!state.items.length) {
+        const empty = document.createElement('div');
+        empty.className = 'queue-empty';
+        empty.textContent = 'Your uploaded images will appear here.';
+        list.appendChild(empty);
+        updateButtons();
+        return;
+      }
+      state.items.forEach(item => {
+        const row = document.createElement('div');
+        row.className = `queue-item ${item.id === state.activeId ? 'active' : ''}`;
+        row.setAttribute('role','button');
+        row.setAttribute('tabindex','0');
+        row.setAttribute('aria-label', `Select ${item.name}`);
+        const img = document.createElement('img');
+        img.className = 'queue-thumb'; img.alt = ''; img.src = item.thumbUrl;
+        const meta = document.createElement('span'); meta.className = 'queue-meta';
+        const name = document.createElement('span'); name.className = 'queue-filename'; name.textContent = item.name;
+        const status = document.createElement('span'); status.className = `queue-status ${item.status === 'done' ? 'done' : item.status === 'processing' ? 'working' : ''}`;
+        status.textContent = item.status === 'done' ? 'Ready to export' : item.status === 'processing' ? 'Processing…' : item.status === 'error' ? 'Load failed' : 'In queue';
+        meta.append(name, status);
+        const remove = document.createElement('button'); remove.className = 'remove-queue'; remove.type = 'button'; remove.textContent = '×'; remove.title = 'Remove image'; remove.setAttribute('aria-label', `Remove ${item.name}`);
+        remove.addEventListener('click', (event) => { event.stopPropagation(); removeItem(item.id); });
+        row.append(img, meta, remove);
+        row.addEventListener('click', () => selectItem(item.id));
+        row.addEventListener('keydown', event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); selectItem(item.id); } });
+        list.appendChild(row);
+      });
+      updateButtons();
+    }
+
+    function selectItem(id) {
+      const item = state.items.find(x => x.id === id);
+      if (!item) return;
+      const previous = activeItem();
+      if (previous && previous.id !== id) releaseOutput(previous);
+      state.activeId = id;
+      $('emptyState').classList.add('hidden');
+      preview.style.display = item.status === 'done' ? 'block' : 'none';
+      $('currentTitle').textContent = item.name;
+      $('currentDimensions').textContent = `${item.width} × ${item.height} px · ${item.originalWidth} × ${item.originalHeight} original`;
+      $('statusPill').textContent = item.status === 'done' ? 'Cutout ready' : item.status === 'processing' ? 'Processing' : 'Queued';
+      $('statusPill').className = `status-pill ${item.status === 'done' ? 'ready' : item.status === 'processing' ? 'working' : ''}`;
+      $('bottomNote').textContent = item.status === 'done' ? 'Background removed. Choose a download format.' : 'This image is waiting to be processed.';
+      if (item.status === 'done') renderPreview();
+      renderQueue();
+      updateButtons();
+    }
+
+    async function decodeImage(file) {
+      if ('createImageBitmap' in window) {
+        try { return await createImageBitmap(file); } catch (_) { /* fallback below */ }
+      }
+      return new Promise((resolve, reject) => {
+        const url = URL.createObjectURL(file);
+        const img = new Image();
+        img.onload = () => { URL.revokeObjectURL(url); resolve(img); };
+        img.onerror = () => { URL.revokeObjectURL(url); reject(new Error('This image format could not be opened by the browser.')); };
+        img.src = url;
+      });
+    }
+
+    function makeThumb(source, width, height) {
+      const c = document.createElement('canvas');
+      const ratio = Math.min(1, 120 / Math.max(width, height));
+      c.width = Math.max(1, Math.round(width * ratio)); c.height = Math.max(1, Math.round(height * ratio));
+      c.getContext('2d').drawImage(source, 0, 0, c.width, c.height);
+      return c.toDataURL('image/jpeg', .72);
+    }
+
+    async function addFiles(fileList) {
+      if (state.processing) { toast('Finish the current batch before adding another one.'); return; }
+      const files = Array.from(fileList || []).filter(file => file && (file.type.startsWith('image/') || /\.(png|jpe?g|webp|gif|bmp|avif|tiff?)$/i.test(file.name)));
+      if (!files.length) { toast('Choose a supported image file.'); return; }
+      const room = Math.max(0, MAX_FILES - state.items.length);
+      if (!room) { toast(`The queue is full. Remove an image before adding more (maximum ${MAX_FILES}).`); return; }
+      if (files.length > room) toast(`Only ${room} more image(s) fit in the queue. The rest were skipped.`);
+      state.processing = true;
+      updateButtons();
+      const accepted = files.slice(0, room);
+      let firstNewId = null;
+      for (let i = 0; i < accepted.length; i++) {
+        const file = accepted[i];
+        if (file.size > MAX_FILE_BYTES) { toast(`${file.name} is larger than 35 MB and was skipped.`); continue; }
+        try {
+          setProgress(`Loading ${file.name}`, (i / accepted.length) * 100);
+          const decoded = await decodeImage(file);
+          const originalWidth = decoded.naturalWidth || decoded.width;
+          const originalHeight = decoded.naturalHeight || decoded.height;
+          if (!originalWidth || !originalHeight) throw new Error('The selected image has invalid dimensions.');
+          const remainingBudget = Math.max(500000, SESSION_PIXEL_BUDGET - state.totalPixels);
+          const scale = Math.min(1, MAX_SIDE / Math.max(originalWidth, originalHeight), Math.sqrt(remainingBudget / (originalWidth * originalHeight)));
+          const width = Math.max(1, Math.round(originalWidth * scale));
+          const height = Math.max(1, Math.round(originalHeight * scale));
+          const canvas = document.createElement('canvas'); canvas.width = width; canvas.height = height;
+          const ctx = canvas.getContext('2d', { willReadFrequently: true });
+          ctx.drawImage(decoded, 0, 0, width, height);
+          if (typeof decoded.close === 'function') decoded.close();
+          const sourceData = ctx.getImageData(0, 0, width, height);
+          const item = {
+            id: `${Date.now()}-${Math.random().toString(36).slice(2,9)}`,
+            name: file.name, originalWidth, originalHeight, width, height,
+            sourceData, mask: new Uint8Array(width * height).fill(255),
+            outputCanvas: document.createElement('canvas'), outputCtx: null,
+            thumbUrl: makeThumb(canvas, width, height), status: 'queued', undoMask: null,
+            sampledColor: null, pointerDown: false
+          };
+          state.items.push(item); state.totalPixels += width * height;
+          if (!firstNewId) firstNewId = item.id;
+          renderQueue();
+        } catch (error) {
+          console.error(error);
+          toast(`${file.name}: ${error.message || 'Could not load this image.'}`);
+        }
+        await yieldFrame();
+      }
+      if (firstNewId && !state.activeId) selectItem(firstNewId);
+      if (firstNewId && !activeItem()) selectItem(firstNewId);
+      // Process newly queued images one at a time to keep memory and CPU use predictable.
+      const pending = state.items.filter(item => item.status === 'queued');
+      for (let i = 0; i < pending.length; i++) {
+        const item = pending[i];
+        try { await processItem(item, i, pending.length); }
+        catch (error) { console.error(error); item.status = 'error'; renderQueue(); toast(`${item.name}: ${error.message || 'Processing failed.'}`); }
+      }
+      state.processing = false;
+      setProgress('Ready', 100, false);
+      if (firstNewId && state.items.some(x => x.id === firstNewId)) selectItem(firstNewId);
+      updateButtons();
+    }
+
+    function edgePalette(item) {
+      const { data } = item.sourceData, w = item.width, h = item.height;
+      const hist = new Uint32Array(4096);
+      const step = Math.max(1, Math.floor((w + h) / 700));
+      const add = (x,y) => {
+        const i = (y*w+x)*4;
+        if (data[i+3] < 24) return;
+        const key = ((data[i] >> 4) << 8) | ((data[i+1] >> 4) << 4) | (data[i+2] >> 4);
+        hist[key]++;
+      };
+      for (let x=0; x<w; x+=step) { add(x,0); add(x,h-1); }
+      for (let y=0; y<h; y+=step) { add(0,y); add(w-1,y); }
+      const top = [];
+      for (let k=0;k<hist.length;k++) if (hist[k]) {
+        let pos = top.length;
+        while (pos && hist[k] > top[pos-1].count) pos--;
+        if (pos < 5) { top.splice(pos,0,{key:k,count:hist[k]}); if (top.length>5) top.pop(); }
+      }
+      if (!top.length) return [{r:255,g:255,b:255}];
+      return top.map(({key}) => ({ r:(((key>>8)&15)<<4)+8, g:(((key>>4)&15)<<4)+8, b:((key&15)<<4)+8 }));
+    }
+
+    async function processItem(item, index=0, total=1) {
+      setStatus(item, 'processing');
+      if (item.id === state.activeId) {
+        $('currentTitle').textContent = item.name;
+        $('currentDimensions').textContent = `${item.width} × ${item.height} px · Processing`;
+        $('statusPill').textContent = 'Processing'; $('statusPill').className = 'status-pill working';
+        preview.style.display = 'none'; $('emptyState').classList.add('hidden');
+      }
+      const w=item.width, h=item.height, n=w*h, data=item.sourceData.data;
+      const tolerance=state.tolerance, feather=state.feather;
+      let palette;
+      const sample = item.sampledColor || null;
+      if (sample) palette=[sample]; else palette=edgePalette(item);
+      const distance = new Uint8Array(n);
+      const candidate = new Uint8Array(n);
+      const mask = new Uint8Array(n).fill(255);
+      const totalStages = 2;
+      for (let y=0; y<h; y++) {
+        let idx=y*w;
+        for (let x=0; x<w; x++,idx++) {
+          const p=idx*4;
+          if (data[p+3] < 12) { distance[idx]=0; candidate[idx]=1; continue; }
+          let best=999;
+          for (let j=0;j<palette.length;j++) {
+            const c=palette[j], dr=data[p]-c.r, dg=data[p+1]-c.g, db=data[p+2]-c.b;
+            const d=Math.sqrt((dr*dr+dg*dg+db*db)/3);
+            if (d<best) best=d;
+          }
+          const d8=Math.min(255,Math.round(best));
+          distance[idx]=d8;
+          if (best<=tolerance) candidate[idx]=1;
+        }
+        if (y%48===0) {
+          const pct=(index/Math.max(1,total))*100 + (y/Math.max(1,h))*45/Math.max(1,total);
+          setProgress(`Finding background · ${item.name}`, pct);
+          await yieldFrame();
+        }
+      }
+      // Flood-fill only candidate pixels connected to the outer image edge.
+      // This protects similarly colored details enclosed inside the subject.
+      const queue = new Int32Array(n);
+      let head=0, tail=0;
+      const seed=(idx) => { if (candidate[idx] && mask[idx]===255) { mask[idx]=0; queue[tail++]=idx; } };
+      for (let x=0;x<w;x++) { seed(x); if(h>1) seed((h-1)*w+x); }
+      for (let y=1;y<h-1;y++) { seed(y*w); if(w>1) seed(y*w+w-1); }
+      let lastYield=0;
+      while (head<tail) {
+        const idx=queue[head++];
+        const x=idx%w;
+        if (x>0) { const q=idx-1; if(candidate[q] && mask[q]===255){mask[q]=0;queue[tail++]=q;} }
+        if (x<w-1) { const q=idx+1; if(candidate[q] && mask[q]===255){mask[q]=0;queue[tail++]=q;} }
+        if (idx>=w) { const q=idx-w; if(candidate[q] && mask[q]===255){mask[q]=0;queue[tail++]=q;} }
+        if (idx<n-w) { const q=idx+w; if(candidate[q] && mask[q]===255){mask[q]=0;queue[tail++]=q;} }
+        if (head-lastYield>180000) {
+          lastYield=head; setProgress(`Separating foreground · ${item.name}`, 50+45*(head/Math.max(1,n))/Math.max(1,total)+index*45/Math.max(1,total)); await yieldFrame();
+        }
+      }
+      // A narrow alpha transition softens color-based edges without blurring the whole subject.
+      if (feather>0) {
+        const low=Math.max(0,tolerance-feather);
+        for (let i=0;i<n;i++) if (mask[i]===0) {
+          const d=distance[i];
+          if (d>low) mask[i]=Math.max(0,Math.min(255,Math.round(((d-low)/Math.max(1,feather))*255)));
+        }
+      }
+      item.mask=mask;
+      item.undoMask=null;
+      item.sampledColor=sample || null;
+      item.status='done';
+      if (item.id===state.activeId) {
+        preview.style.display='block'; $('emptyState').classList.add('hidden');
+        $('currentDimensions').textContent=`${item.width} × ${item.height} px · ${item.originalWidth} × ${item.originalHeight} original`;
+        $('statusPill').textContent='Cutout ready'; $('statusPill').className='status-pill ready';
+        $('bottomNote').textContent='Background removed. Choose a download format.';
+        renderPreview();
+      }
+      renderQueue(); updateButtons();
+      setProgress(`Finished ${item.name}`, ((index+1)/Math.max(1,total))*100);
+    }
+
+    function releaseOutput(item) {
+      if (item && item.outputCanvas) { item.outputCanvas.width = 1; item.outputCanvas.height = 1; item.outputCtx = null; }
+    }
+
+    function refreshCutout(item) {
+      if (!item.outputCtx || item.outputCanvas.width !== item.width || item.outputCanvas.height !== item.height) {
+        item.outputCanvas.width = item.width; item.outputCanvas.height = item.height;
+        item.outputCtx = item.outputCanvas.getContext('2d');
+      }
+      const imageData = item.outputCtx.createImageData(item.width,item.height);
+      const src=item.sourceData.data, out=imageData.data, mask=item.mask;
+      for(let i=0,p=0;i<mask.length;i++,p+=4){
+        out[p]=src[p]; out[p+1]=src[p+1]; out[p+2]=src[p+2];
+        out[p+3]=Math.round(src[p+3]*mask[i]/255);
+      }
+      item.outputCtx.putImageData(imageData,0,0);
+    }
+
+    function drawCover(ctx, image, w, h) {
+      const iw=image.width || image.naturalWidth, ih=image.height || image.naturalHeight;
+      const scale=Math.max(w/iw,h/ih), dw=iw*scale, dh=ih*scale;
+      ctx.drawImage(image,(w-dw)/2,(h-dh)/2,dw,dh);
+    }
+
+    function renderPreview() {
+      const item=activeItem(); if(!item || item.status!=='done') return;
+      refreshCutout(item);
+      preview.width=item.width; preview.height=item.height;
+      previewCtx.clearRect(0,0,item.width,item.height);
+      if(state.background!=='transparent') {
+        if(state.backgroundBitmap) drawCover(previewCtx,state.backgroundBitmap,item.width,item.height);
+        else { previewCtx.fillStyle=state.background; previewCtx.fillRect(0,0,item.width,item.height); }
+      }
+      previewCtx.drawImage(item.outputCanvas,0,0);
+      preview.style.display='block';
+      updateButtons();
+    }
+
+    function exportCanvas(item, standard=false) {
+      refreshCutout(item);
+      const scale=standard ? Math.min(1,1600/Math.max(item.width,item.height)) : 1;
+      const w=Math.max(1,Math.round(item.width*scale)), h=Math.max(1,Math.round(item.height*scale));
+      const canvas=document.createElement('canvas'); canvas.width=w; canvas.height=h;
+      const ctx=canvas.getContext('2d');
+      if(state.background!=='transparent') {
+        if(state.backgroundBitmap) drawCover(ctx,state.backgroundBitmap,w,h);
+        else {ctx.fillStyle=state.background;ctx.fillRect(0,0,w,h);}
+      }
+      ctx.drawImage(item.outputCanvas,0,0,w,h);
+      return canvas;
+    }
+
+    function triggerDownload(blob, filename) {
+      const url=URL.createObjectURL(blob);
+      const a=document.createElement('a'); a.href=url; a.download=filename; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(()=>URL.revokeObjectURL(url),1500);
+    }
+    function canvasBlob(canvas) { return new Promise((resolve,reject)=>canvas.toBlob(blob=>blob?resolve(blob):reject(new Error('The browser could not export this image.')),'image/png')); }
+
+    async function downloadOne(standard) {
+      const item=activeItem(); if(!item || item.status!=='done') return;
+      try {
+        const canvas=exportCanvas(item,standard);
+        const blob=await canvasBlob(canvas);
+        triggerDownload(blob,`${safeName(item.name)}-${standard?'standard':'HD'}.png`);
+        toast(standard?'Standard PNG downloaded.':'HD PNG downloaded.');
+      } catch(error) { toast(error.message || 'Export failed.'); }
+    }
+
+    async function shareCurrentImage() {
+      const item = activeItem();
+      if (!item || item.status !== 'done') return;
+      const button = $('shareBtn');
+      button.disabled = true;
+      try {
+        const blob = await canvasBlob(exportCanvas(item, false));
+        const fileName = `${safeName(item.name)}-background-removed.png`;
+        const file = new File([blob], fileName, {type:'image/png'});
+        const shareData = {files:[file], title:'Background removed image', text:'Created with Remove.bg by SANKHA'};
+        if (navigator.share && navigator.canShare && navigator.canShare({files:[file]})) {
+          await navigator.share(shareData);
+        } else if (navigator.share) {
+          await navigator.share({title:'Remove.bg by SANKHA', text:'Remove image backgrounds with Remove.bg.', url:location.href});
+        } else if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(location.href);
+          toast('Page link copied. Your browser can share the image from the downloaded PNG.');
+        } else {
+          toast('Use your browser menu to share this page.');
+        }
+      } catch (error) {
+        if (error && error.name !== 'AbortError') toast(error.message || 'Sharing is not available in this browser.');
+      } finally {
+        button.disabled = false;
+        updateButtons();
+      }
+    }
+
+    // Minimal ZIP writer (STORE method). It keeps this app independent of ZIP libraries.
+    const crcTable = (() => {
+      const table=new Uint32Array(256);
+      for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?(0xedb88320^(c>>>1)):(c>>>1);table[n]=c>>>0;}
+      return table;
+    })();
+    function crc32(bytes){let c=0xffffffff;for(let i=0;i<bytes.length;i++)c=crcTable[(c^bytes[i])&0xff]^(c>>>8);return (c^0xffffffff)>>>0;}
+    function u16(view,offset,value){view.setUint16(offset,value,true)}
+    function u32(view,offset,value){view.setUint32(offset,value>>>0,true)}
+    function dosDateTime(){const d=new Date();return {time:(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),date:((d.getFullYear()-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate()};}
+    async function makeZip(entries) {
+      const encoder=new TextEncoder(), parts=[], central=[]; let offset=0;
+      const dt=dosDateTime();
+      for(const entry of entries){
+        const name=encoder.encode(entry.name), bytes=new Uint8Array(await entry.blob.arrayBuffer()), crc=crc32(bytes);
+        const local=new Uint8Array(30+name.length), lv=new DataView(local.buffer);
+        u32(lv,0,0x04034b50);u16(lv,4,20);u16(lv,6,0x0800);u16(lv,8,0);u16(lv,10,dt.time);u16(lv,12,dt.date);u32(lv,14,crc);u32(lv,18,bytes.length);u32(lv,22,bytes.length);u16(lv,26,name.length);u16(lv,28,0);local.set(name,30);
+        parts.push(local,bytes);
+        const c=new Uint8Array(46+name.length), cv=new DataView(c.buffer);
+        u32(cv,0,0x02014b50);u16(cv,4,20);u16(cv,6,20);u16(cv,8,0x0800);u16(cv,10,0);u16(cv,12,dt.time);u16(cv,14,dt.date);u32(cv,16,crc);u32(cv,20,bytes.length);u32(cv,24,bytes.length);u16(cv,28,name.length);u16(cv,30,0);u16(cv,32,0);u16(cv,34,0);u16(cv,36,0);u32(cv,38,0);u32(cv,42,offset);c.set(name,46);
+        central.push(c); offset+=local.length+bytes.length;
+      }
+      const centralSize=central.reduce((sum,b)=>sum+b.length,0);
+      const end=new Uint8Array(22), ev=new DataView(end.buffer);
+      u32(ev,0,0x06054b50);u16(ev,4,0);u16(ev,6,0);u16(ev,8,entries.length);u16(ev,10,entries.length);u32(ev,12,centralSize);u32(ev,16,offset);u16(ev,20,0);
+      return new Blob([...parts,...central,end],{type:'application/zip'});
+    }
+
+    async function downloadAll() {
+      const items=state.items.filter(x=>x.status==='done');
+      if(!items.length) return;
+      const button=$('downloadAllBtn'); button.disabled=true; button.innerHTML='<span class="spinner"></span> Preparing ZIP';
+      try {
+        const entries=[];
+        for(let i=0;i<items.length;i++){
+          const item=items[i]; setProgress(`Preparing ${item.name}`,((i)/items.length)*100);
+          const blob=await canvasBlob(exportCanvas(item,false));
+          entries.push({name:`${String(i+1).padStart(2,'0')}-${safeName(item.name)}-HD.png`,blob});
+          if (item.id !== state.activeId) releaseOutput(item);
+          await yieldFrame();
+        }
+        const zip=await makeZip(entries);
+        triggerDownload(zip,'remove-bg-images.zip');
+        toast(`${items.length} image(s) added to your ZIP download.`);
+      } catch(error) { console.error(error); toast(error.message || 'Could not create the ZIP file.'); }
+      finally { button.textContent='↓ Download all'; updateButtons(); setProgress('Ready',100,false); }
+    }
+
+    function removeItem(id) {
+      const index=state.items.findIndex(x=>x.id===id); if(index<0) return;
+      const [removed]=state.items.splice(index,1); releaseOutput(removed); state.totalPixels=Math.max(0,state.totalPixels-removed.width*removed.height);
+      if(state.activeId===id){state.activeId=state.items[Math.min(index,state.items.length-1)]?.id || null;}
+      if(state.activeId) selectItem(state.activeId);
+      else {
+        preview.style.display='none'; $('emptyState').classList.remove('hidden');
+        $('currentTitle').textContent='No image selected'; $('currentDimensions').textContent='Choose an image to begin';
+        $('statusPill').textContent='Waiting for image'; $('statusPill').className='status-pill';
+        $('bottomNote').textContent='Select an image to view its cutout.'; renderQueue();
+      }
+      updateButtons();toast('Image removed from the queue.');
+    }
+
+    function clearQueue() {
+      if(!state.items.length) return;
+      state.items=[];state.activeId=null;state.totalPixels=0;state.editing=false;state.downloadOpen=false;
+      preview.style.display='none';$('emptyState').classList.remove('hidden');
+      $('currentTitle').textContent='No image selected';$('currentDimensions').textContent='Choose an image to begin';
+      $('statusPill').textContent='Waiting for image';$('statusPill').className='status-pill';
+      $('bottomNote').textContent='Select an image to view its cutout.';
+      renderQueue();setProgress('Ready',100,false);toast('Queue cleared.');
+    }
+
+    function setBackground(value) {
+      state.background=value;
+      document.querySelectorAll('.swatch').forEach(btn=>btn.classList.toggle('selected',btn.dataset.bg===value));
+      if(value!=='transparent') $('customColor').value=value;
+      renderPreview();
+    }
+
+    async function loadBackground(file) {
+      if(!file) return;
+      if(!file.type.startsWith('image/')) {toast('Choose an image file for the background.');return;}
+      try {
+        const decoded=await decodeImage(file);
+        if(state.backgroundBitmap && typeof state.backgroundBitmap.close==='function') state.backgroundBitmap.close();
+        const oldThumb=$('backgroundThumb');if(oldThumb.src.startsWith('blob:'))URL.revokeObjectURL(oldThumb.src);
+        state.backgroundBitmap=decoded;state.backgroundName=file.name;state.background='image';
+        $('backgroundThumb').src=URL.createObjectURL(file);$('backgroundName').textContent=file.name;
+        $('backgroundImageRow').classList.remove('hidden');
+        document.querySelectorAll('.swatch').forEach(btn=>btn.classList.remove('selected'));
+        renderPreview();toast('Background image added.');
+      } catch(error){toast(error.message || 'Could not open that background image.');}
+    }
+    function removeBackgroundImage() {
+      if(state.backgroundBitmap && typeof state.backgroundBitmap.close==='function') state.backgroundBitmap.close();
+      state.backgroundBitmap=null;state.backgroundName='';
+      const thumb=$('backgroundThumb');if(thumb.src.startsWith('blob:'))URL.revokeObjectURL(thumb.src);thumb.removeAttribute('src');
+      $('backgroundImageRow').classList.add('hidden');setBackground('transparent');
+    }
+
+    function chooseTab(tab) {
+      const cut=tab==='cutout';
+      $('cutoutSettings').classList.toggle('hidden',!cut);$('backgroundSettings').classList.toggle('hidden',cut);
+      $('cutoutTab').classList.toggle('active',cut);$('backgroundTab').classList.toggle('active',!cut);
+      $('cutoutTab').setAttribute('aria-selected',String(cut));$('backgroundTab').setAttribute('aria-selected',String(!cut));
+    }
+
+    function brushAt(event) {
+      const item=activeItem();if(!item || item.status!=='done')return;
+      const rect=preview.getBoundingClientRect();
+      const sx=preview.width/rect.width,sy=preview.height/rect.height;
+      const x=Math.round((event.clientX-rect.left)*sx),y=Math.round((event.clientY-rect.top)*sy);
+      const radius=Math.max(1,(state.brushSize/2)*(sx+sy)/2);
+      const left=Math.max(0,Math.floor(x-radius)),right=Math.min(item.width-1,Math.ceil(x+radius));
+      const top=Math.max(0,Math.floor(y-radius)),bottom=Math.min(item.height-1,Math.ceil(y+radius));
+      const value=state.brush==='erase'?0:255;
+      for(let py=top;py<=bottom;py++)for(let px=left;px<=right;px++)if((px-x)*(px-x)+(py-y)*(py-y)<=radius*radius)item.mask[py*item.width+px]=value;
+      renderPreview();
+    }
+
+    preview.addEventListener('pointerdown',event=>{
+      const item=activeItem();if(!item||item.status!=='done')return;
+      if(state.sampling){
+        const rect=preview.getBoundingClientRect();const x=Math.max(0,Math.min(item.width-1,Math.floor((event.clientX-rect.left)*preview.width/rect.width)));const y=Math.max(0,Math.min(item.height-1,Math.floor((event.clientY-rect.top)*preview.height/rect.height)));
+        const p=(y*item.width+x)*4,d=item.sourceData.data;
+        const color={r:d[p],g:d[p+1],b:d[p+2]};item.sampledColor=color;state.sampledColor=color;state.mode='sample';
+        document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('active',b.dataset.mode==='sample'));
+        state.sampling=false;preview.style.cursor='crosshair';toast(`Background color selected: RGB ${color.r}, ${color.g}, ${color.b}. Applying…`);
+        state.processing=true;updateButtons();processItem(item).finally(()=>{state.processing=false;setProgress('Ready',100,false);updateButtons();});return;
+      }
+      if(state.processing)return;
+      item.undoMask=item.mask.slice();item.pointerDown=true;preview.setPointerCapture(event.pointerId);brushAt(event);updateButtons();
+    });
+    preview.addEventListener('pointermove',event=>{const item=activeItem();if(item?.pointerDown)brushAt(event);});
+    function finishBrush(){const item=activeItem();if(item)item.pointerDown=false;updateButtons();}
+    preview.addEventListener('pointerup',finishBrush);preview.addEventListener('pointercancel',finishBrush);preview.addEventListener('lostpointercapture',finishBrush);
+
+    $('undoBtn').addEventListener('click',()=>{const item=activeItem();if(item?.undoMask){item.mask=item.undoMask;item.undoMask=null;renderPreview();updateButtons();toast('Last brush edit undone.');}});
+    $('mainUploadBtn').addEventListener('click',()=>$('fileInput').click());
+    $('addMoreBtn').addEventListener('click',()=>$('fileInput').click());
+    $('queueAddBtn').addEventListener('click',()=>$('fileInput').click());
+    $('fileInput').addEventListener('change',event=>{addFiles(event.target.files);event.target.value='';});
+    $('clearAllBtn').addEventListener('click',clearQueue);
+    $('downloadAllBtn').addEventListener('click',()=>{state.downloadOpen=false;updateButtons();downloadAll();});
+    $('downloadStandardBtn').addEventListener('click',()=>{state.downloadOpen=false;updateButtons();downloadOne(true);});
+    $('downloadHdBtn').addEventListener('click',()=>{state.downloadOpen=false;updateButtons();downloadOne(false);});
+    $('downloadOptionsBtn').addEventListener('click',()=>{state.downloadOpen=!state.downloadOpen;updateButtons();});
+    $('editToggleBtn').addEventListener('click',()=>{state.editing=!state.editing;state.downloadOpen=false;chooseTab('cutout');updateButtons();if(state.editing && window.matchMedia('(max-width: 1120px)').matches){$('settingsPanel').scrollIntoView({behavior:'smooth',block:'start'});}});
+    $('closeEditBtn').addEventListener('click',()=>{state.editing=false;updateButtons();});
+    $('shareBtn').addEventListener('click',shareCurrentImage);
+    document.addEventListener('click',event=>{if(state.downloadOpen&&!event.target.closest('.download-wrap')){state.downloadOpen=false;updateButtons();}});
+    $('cutoutTab').addEventListener('click',()=>chooseTab('cutout'));
+    $('backgroundTab').addEventListener('click',()=>chooseTab('background'));
+    document.querySelectorAll('[data-mode]').forEach(btn=>btn.addEventListener('click',()=>{
+      state.mode=btn.dataset.mode;state.sampledColor=null;
+      if(state.mode==='auto'){const item=activeItem();if(item)item.sampledColor=null;}
+      if(state.mode==='sample') toast('Use “Pick background from image”, then click the background in the preview.');
+      document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('active',b===btn));
+    }));
+    $('toleranceRange').addEventListener('input',event=>{state.tolerance=Number(event.target.value);$('toleranceValue').textContent=state.tolerance;});
+    $('featherRange').addEventListener('input',event=>{state.feather=Number(event.target.value);$('featherValue').textContent=state.feather;});
+    $('brushRange').addEventListener('input',event=>{state.brushSize=Number(event.target.value);$('brushValue').textContent=`${state.brushSize} px`;});
+    document.querySelectorAll('[data-brush]').forEach(btn=>btn.addEventListener('click',()=>{
+      state.brush=btn.dataset.brush;document.querySelectorAll('[data-brush]').forEach(b=>b.classList.toggle('active',b===btn));
+    }));
+    $('processBtn').addEventListener('click',async()=>{
+      const item=activeItem();if(!item||state.processing)return;
+      state.processing=true;updateButtons();
+      try{await processItem(item);}catch(error){console.error(error);toast(error.message||'Processing failed.');}
+      finally{state.processing=false;setProgress('Ready',100,false);updateButtons();}
+    });
+    $('pickColorBtn').addEventListener('click',()=>{state.sampling=true;preview.style.cursor='copy';toast('Click the background area in the image preview to sample its color.');});
+    document.querySelectorAll('.swatch').forEach(btn=>btn.addEventListener('click',()=>{if(state.backgroundBitmap)removeBackgroundImage();setBackground(btn.dataset.bg);}));
+    $('customColor').addEventListener('input',event=>{if(state.backgroundBitmap)removeBackgroundImage();setBackground(event.target.value);});
+    $('addBackgroundBtn').addEventListener('click',()=>$('backgroundInput').click());
+    $('backgroundInput').addEventListener('change',event=>{loadBackground(event.target.files[0]);event.target.value='';});
+    $('removeBackgroundBtn').addEventListener('click',removeBackgroundImage);
+
+    ['dragenter','dragover'].forEach(type=>stage.addEventListener(type,event=>{event.preventDefault();stage.classList.add('drop-active');}));
+    ['dragleave','drop'].forEach(type=>stage.addEventListener(type,event=>{event.preventDefault();stage.classList.remove('drop-active');}));
+    stage.addEventListener('drop',event=>{if(event.dataTransfer?.files?.length)addFiles(event.dataTransfer.files);});
+    document.addEventListener('dragover',event=>event.preventDefault());
+    document.addEventListener('drop',event=>{if(!stage.contains(event.target)){event.preventDefault();if(event.dataTransfer?.files?.length)addFiles(event.dataTransfer.files);}});
+    document.addEventListener('paste',event=>{
+      const files=Array.from(event.clipboardData?.items||[]).filter(x=>x.type.startsWith('image/')).map(x=>x.getAsFile()).filter(Boolean);
+      if(files.length)addFiles(files);
+    });
+
+    renderQueue();updateButtons();
+  })();
+  </script>
+</body>
+</html>
